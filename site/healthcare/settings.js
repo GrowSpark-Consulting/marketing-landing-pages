@@ -12,7 +12,7 @@
 window.GS_SETTINGS = {
 
   // ----- Connection. Paste the Apps Script web app link here (ends in /exec)
-  "backendUrl": "",
+  "backendUrl": "https://script.google.com/macros/s/AKfycbxE9mev2dOtEuanfTSi1pCzGaavsvrWBTr4gOHzRZqKDURmd3IGZ3x0fVSzpnDUr0oF/exec",
 
   // ----- Business details
   "businessName": "Grow Spark Consulting",
